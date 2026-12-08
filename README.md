@@ -12,9 +12,9 @@ round-robin of six candidates judged by the house judge model
 ## The entry
 
 > Rinse the cooked noodles under cold water until springy, then plunge them
-> into steaming broth so each strand snaps with the chew of a ramen-shop bowl.
+> into fragrant steaming broth so each strand snaps with the chew of a ramen-shop bowl.
 
-150 characters, one sentence, no trailing newline.
+159 characters, one sentence, no trailing newline.
 
 ## How it runs
 
